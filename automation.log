@@ -1,0 +1,26 @@
+2026-12-10 22:31:34,785 - INFO - Automation started.
+2026-12-10 22:31:34,785 - INFO - Input folder validated.
+2026-12-10 22:31:34,785 - WARNING - No CSV files found.
+2026-12-10 22:31:34,785 - INFO - Automation completed.
+2026-12-10 22:31:49,992 - INFO - Automation started.
+2026-12-10 22:31:49,993 - INFO - Input folder validated.
+2026-12-10 22:31:49,993 - WARNING - No CSV files found.
+2026-12-10 22:31:49,993 - INFO - Automation completed.
+2026-12-10 22:33:27,907 - INFO - Automation started.
+2026-12-10 22:33:27,907 - INFO - Input folder validated.
+2026-12-10 22:33:27,907 - WARNING - No CSV files found.
+2026-12-10 22:33:27,907 - INFO - Automation completed.
+2026-12-10 22:43:14,452 - INFO - Automation started.
+2026-12-10 22:43:14,453 - INFO - Input folder validated successfully.
+2026-12-10 22:43:14,453 - INFO - Total files: 2
+2026-12-10 22:43:14,453 - INFO - CSV files: 2
+2026-12-10 22:43:14,453 - INFO - Other files: 0
+2026-12-10 22:43:14,453 - INFO - CSV file processing started: client_b.csv
+2026-12-10 22:43:14,454 - INFO - Columns in client_b.csv: ['campaign_name', 'impressions', 'clicks', 'conversions']
+2026-12-10 22:43:14,454 - INFO - Total records in client_b.csv: 2
+2026-12-10 22:43:14,454 - INFO - Successfully processed: client_b.csv
+2026-12-10 22:43:14,454 - INFO - CSV file processing started: client_a.csv
+2026-12-10 22:43:14,454 - INFO - Columns in client_a.csv: ['campaign_name', 'impressions', 'clicks', 'conversions']
+2026-12-10 22:43:14,454 - INFO - Total records in client_a.csv: 3
+2026-12-10 22:43:14,454 - INFO - Successfully processed: client_a.csv
+2026-12-10 22:43:14,454 - INFO - Automation completed.
