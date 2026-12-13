@@ -1,43 +1,8 @@
-from pathlib import Path
-import csv
+from handlers.csv_handler import inspect_csvfiles
+from handlers.file_handler import validate_folder, get_csv_files
+import logger_config
 
-def validate_folder(folder_path):
 
-    folder = Path(folder_path)
-
-    if not folder.exists():
-        raise FileNotFoundError("Input folder not found.")
-
-    if not folder.is_dir():
-        raise NotADirectoryError("Input path is not a folder.")
-    
-    return folder
-
-def get_csv_files(folder):
-
-    all_files = [file for file in folder.iterdir() if file.is_file()]
-    csv_files = [file for file in all_files if file.suffix.lower() ==".csv"]
-
-    totalfiles = len(all_files)
-    csvfiles= len(csv_files)
-    otherfiles = totalfiles-csvfiles
-
-    return csv_files,totalfiles,csvfiles,otherfiles
-
-def inspect_csvfiles(file_path):
-
-    with open(file_path,"r", newline ="") as file:
-
-        reader = csv.DictReader(file)
-
-        column = reader.fieldnames or []
-
-        count =0
-
-        for row in reader:
-            count += 1
-
-    return column, count
 
 def main():
 
